@@ -467,7 +467,7 @@ func updateInProgressSet(event events.Event, inProgress map[string]struct{}) {
 func notifyTimeout(eventDelayS float64) time.Duration {
 	const (
 		shortDelayS             = 10
-		shortDelayMultiplicator = 6
+		shortDelayMultiplicator = 10
 		longDelayS              = 60
 		longDelayTimeout        = time.Minute
 	)
